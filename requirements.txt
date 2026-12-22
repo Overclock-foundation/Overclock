@@ -1,6 +1,6 @@
 # --- API (FastAPI) ---
-fastapi==0.167.0
-uvicorn==0.56.0
+fastapi==0.168.3
+uvicorn==0.58.0
 slowapi==0.1.10
 
 # --- Shared: HTTP / networking ---
@@ -33,6 +33,6 @@ pytest_asyncio==1.5.0
 pytest-cov==7.1.0
 pre-commit==4.7.0
 ruff==0.17.8
-mypy==2.4.1
+mypy==2.5.0
 types-requests==2.33.0.20261030
 art==6.5
